@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Constraint_layout">
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/vert_20"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.2"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/vert_50"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.5"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/vert_80"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.8"/>
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/hori_20"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.2"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/hori_40"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.4"/>
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.6"
+        android:id="@+id/horizontal_60"/>
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.8"
+        android:id="@+id/horizontal_80"/>
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.8"
+        android:id="@+id/horizontal_90"/>
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_20"
+        app:layout_constraintEnd_toEndOf="@id/vert_50"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/hori_20"/>
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_50"
+        app:layout_constraintEnd_toEndOf="@id/vert_80"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/hori_20"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_50"
+        app:layout_constraintEnd_toEndOf="@id/vert_80"
+        app:layout_constraintTop_toTopOf="@id/hori_20"
+        app:layout_constraintBottom_toTopOf="@id/hori_40"/>
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_20"
+        app:layout_constraintEnd_toEndOf="@id/vert_50"
+        app:layout_constraintTop_toTopOf="@id/hori_20"
+        app:layout_constraintBottom_toTopOf="@id/hori_40"/>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_50"
+        app:layout_constraintEnd_toEndOf="@id/vert_80"
+        app:layout_constraintTop_toTopOf="@id/hori_40"
+        app:layout_constraintBottom_toTopOf="@id/horizontal_60"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_20"
+        app:layout_constraintEnd_toEndOf="@id/vert_50"
+        app:layout_constraintTop_toTopOf="@id/hori_20"
+        app:layout_constraintBottom_toTopOf="@id/horizontal_60"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_20"
+        app:layout_constraintEnd_toEndOf="@id/vert_50"
+        app:layout_constraintTop_toTopOf="@id/horizontal_60"
+        app:layout_constraintBottom_toTopOf="@id/horizontal_80"/>
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_50"
+        app:layout_constraintEnd_toEndOf="@id/vert_80"
+        app:layout_constraintTop_toTopOf="@id/horizontal_60"
+        app:layout_constraintBottom_toTopOf="@id/horizontal_80"/>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_20"
+        app:layout_constraintEnd_toEndOf="@id/vert_50"
+        app:layout_constraintTop_toTopOf="@id/horizontal_80"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="@id/vert_50"
+        app:layout_constraintEnd_toEndOf="@id/vert_80"
+        app:layout_constraintTop_toTopOf="@id/horizontal_80"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
